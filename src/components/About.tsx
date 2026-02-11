@@ -50,7 +50,7 @@ export function About() {
               transition={{ delay: 0.2 }}
               className="inline-block mb-4"
             >
-              <span className="bg-gradient-to-r from-[#3B4BA0] to-[#FF8C42] bg-clip-text text-transparent font-semibold tracking-wider uppercase text-sm">
+              <span className="bg-gradient-to-r from-[#FFFFFF] to-[#FF8C42] bg-clip-text text-transparent font-semibold tracking-wider uppercase text-sm">
                 About Us
               </span>
             </motion.div>
